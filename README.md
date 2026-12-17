@@ -1,4 +1,4 @@
-# Operational Efficiency Audit — Pro Version
+# Operational Efficiency Audit
 
 A portfolio-ready business operations analytics project built with Python, Pandas, Streamlit and Plotly, with starter SQL and Power BI materials.
 
@@ -33,11 +33,3 @@ venv\Scripts\activate.bat
 ```
 Then install and run the same commands.
 
-## Suggested GitHub repository description
-Interactive Operational Efficiency Audit dashboard using Python, Pandas, Streamlit and Plotly, supported by SQL analysis and Power BI DAX measures.
-
-## Suggested resume bullet
-Built an interactive operational audit dashboard to analyze 900 sample records, monitor cost, productivity, quality and delay KPIs, compare department performance, and generate rule-based audit observations using Python, Pandas and Plotly.
-
-## Important
-This is a learning/portfolio demonstration with synthetic data and illustrative targets. Findings are descriptive, not causal. Validate any business decision using real company data.
